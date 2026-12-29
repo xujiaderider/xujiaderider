@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="48" viewBox="0 0 680 48">
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="48" viewBox="0 0 730 48">
   <defs>
     <style>
       text{font-family:"STKaiti","KaiTi","Kaiti SC","Microsoft YaHei",serif;font-weight:700;font-size:25px;letter-spacing:2px;fill:#d6efff}
@@ -10,11 +10,12 @@
         33%{opacity:0;clip-path:inset(0 0 0 0)}
         100%{opacity:0;clip-path:inset(0 100% 0 0)}
       }
+      .l0{opacity:0;animation:typing 13.2s linear 0s infinite both;}.l1{opacity:0;animation:typing 13.2s linear 4.4s infinite both;}.l2{opacity:0;animation:typing 13.2s linear 8.8s infinite both;}
       .note{animation:tw 2.4s ease-in-out infinite}
       @keyframes tw{0%,100%{opacity:.35}50%{opacity:1}}
     </style>
   </defs>
   <text class="note" x="14" y="33" font-size="22" text-anchor="middle" fill="#66ccff">♪</text>
-  <text class="note" x="666" y="33" font-size="22" text-anchor="middle" fill="#66ccff" style="animation-delay:1.2s">♫</text>
-  <text class="l0" x="340" y="33" text-anchor="middle">♪ 34 款单文件小游戏 · 打开即玩</text><text class="l1" x="340" y="33" text-anchor="middle">♪ 动作 · 射击 · 策略 · 经营 · 解谜 · 音游 · 治愈</text><text class="l2" x="340" y="33" text-anchor="middle">♪ 66CCFF —— 天依蓝的晴空与镜水</text>
+  <text class="note" x="714" y="33" font-size="22" text-anchor="middle" fill="#66ccff" style="animation-delay:1.2s">♫</text>
+  <text class="l0" x="365" y="33" text-anchor="middle">♪ 34 款单文件小游戏 · 打开即玩</text><text class="l1" x="365" y="33" text-anchor="middle">♪ 动作 · 射击 · 策略 · 经营 · 解谜 · 音游 · 治愈</text><text class="l2" x="365" y="33" text-anchor="middle">♪ 66CCFF —— 天依蓝的晴空与镜水</text>
 </svg>
