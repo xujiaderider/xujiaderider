@@ -1,12 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="136" height="34" viewBox="0 0 136 34" role="img" aria-label="34 款小游戏">
-  <defs>
-    <linearGradient id="g84439" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ff5fa2"/><stop offset="1" stop-color="#ffb86b"/>
-    </linearGradient>
-    <filter id="sg84439" x="-10%" y="-30%" width="120%" height="180%">
-      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.35"/>
-    </filter>
-  </defs>
-  <rect x="1" y="1" width="134" height="32" rx="16" fill="url(#g84439)" stroke="rgba(255,255,255,0.55)" stroke-width="1.2" filter="url(#sg84439)"/>
-  <text x="68.0" y="22.4" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="700" font-size="15" fill="#ffffff" letter-spacing="0.6">♥ 34 款小游戏</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="137" height="34" viewBox="0 0 137 34" role="img" aria-label="34 款小游戏">
+  <rect x="1" y="1" width="135" height="32" rx="16" fill="#0a2446" fill-opacity="0.92" stroke="#66ccff" stroke-opacity="0.9" stroke-width="1.4"/>
+  <text x="18" y="22.2" font-size="17" fill="#66ccff" font-family="Segoe UI Symbol, Segoe UI, Microsoft YaHei, sans-serif" font-weight="700">♪</text>
+  <text x="33.7" y="22.2" font-size="15" fill="#e6f5ff" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="600" letter-spacing="0.5">34 款小游戏</text>
 </svg>

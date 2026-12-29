@@ -1,38 +1,38 @@
 <div align="center">
-<img src="assets/banner.png" alt="xujiaderider · 星屑游戏收藏馆" width="100%">
+<img src="assets/banner.jpg" alt="天依的游戏匣 · 66CCFF" width="100%">
 
-<img src="assets/typing.svg" alt="single-file HTML games · open and play" width="620">
+<img src="assets/typing.svg" alt="♪ 34 款单文件小游戏 · 打开即玩" width="640">
 
 <br>
 
 <a href="https://xujiaderider.github.io/mini-games"><img src="assets/badge-play.svg" alt="在线试玩"></a>
-<a href="https://github.com/xujiaderider/mini-games"><img src="assets/badge-repo.svg" alt="源码仓库"></a>
-<a href="#-游戏图鉴"><img src="assets/badge-games.svg" alt="34 款小游戏"></a>
-<a href="#-游戏图鉴"><img src="assets/badge-cats.svg" alt="9 大分类"></a>
+<a href="https://github.com/xujiaderider/mini-games"><img src="assets/badge-repo.svg" alt="GitHub 源码"></a>
+<img src="assets/badge-games.svg" alt="34 款小游戏">
+<img src="assets/badge-offline.svg" alt="单文件 · 离线可玩">
 
 </div>
 
+## ♪ 你好，我是 xujiaderider
+
 <table>
 <tr>
-<td width="62%" valign="top">
+<td width="60%" valign="middle">
 
-## ✦ 你好，我是 xujiaderider
+喜欢把脑洞做成小游戏的独立开发者。
 
-一个喜欢把脑洞变成小游戏的独立开发者。
+偏爱 **像素美术、治愈解压、精致的小而美**，偶尔也搞点克苏鲁与硬核动作。所有游戏都是**单文件 HTML**：打开即玩，断网也能玩。
 
-偏爱 **二次元、像素美术、治愈解压、精致的小而美**，偶尔也搞点克苏鲁与硬核动作。
-
-- 🎮 正在维护：**星屑游戏收藏馆** —— 34 款单文件网页小游戏，打开即玩
-- 🧩 偏爱：单文件 HTML、程序化美术与音乐、零依赖、离线可玩
-- 🌱 正在折腾：Three.js · HD-2D · 关卡与数值设计
-- 💌 来找我玩：[**在线合集**](https://xujiaderider.github.io/mini-games) · [**合集仓库**](https://github.com/xujiaderider/mini-games)
+- ♪ 正在维护 **天依的游戏匣** —— 34 款小游戏
+- ♪ 偏爱 单文件 HTML、程序化美术与音乐、零依赖
+- ♪ 正在折腾 Three.js · HD-2D · 关卡与数值设计
+- ♪ 来找我玩 [**在线合集**](https://xujiaderider.github.io/mini-games) · [**合集仓库**](https://github.com/xujiaderider/mini-games)
 
 </td>
-<td width="38%" valign="top" align="center">
+<td width="40%" valign="top" align="center">
 
-<img src="assets/mascot.png" alt="看板娘 · 炼金术少女" width="225">
+<img src="assets/girl.jpg" alt="66CCFF · 晴空与镜水" width="230">
 
-<sub>✦ 收藏馆看板娘 · 炼金术少女 ✦</sub>
+<sub>♪ 66CCFF · 天依蓝的晴空与镜水</sub>
 
 </td>
 </tr>
@@ -40,21 +40,21 @@
 
 ---
 
-## ✨ 星屑游戏收藏馆 · Mini Games Collection
+## ♪ 天依的游戏匣 · 曲目单
 
-> **34 款**单文件小游戏 · **9 大分类** · 全部**打开即玩、离线可跑、无需安装**
+> **34 款**单文件小游戏 · **9 个分类** · 打开即玩，断网也能玩
 
 <div align="center">
 
-<a href="https://xujiaderider.github.io/mini-games"><kbd> 　▶ 进入在线合集 · 马上开玩 　</kbd></a>
+<img src="assets/cat-act.svg" alt="动作 7"> <img src="assets/cat-shooter.svg" alt="射击 3"> <img src="assets/cat-strategy.svg" alt="策略 3"> <img src="assets/cat-sim.svg" alt="模拟经营 4"> <img src="assets/cat-puzzle.svg" alt="解谜 4"> <img src="assets/cat-rhythm.svg" alt="节奏 2"> <img src="assets/cat-arcade.svg" alt="街机 5"> <img src="assets/cat-cozy.svg" alt="治愈 4"> <img src="assets/cat-lab.svg" alt="实验 2">
 
 <br>
 
-<img src="assets/cat-act.svg" alt="动作 7"> <img src="assets/cat-shooter.svg" alt="射击 3"> <img src="assets/cat-strategy.svg" alt="策略 3"> <img src="assets/cat-sim.svg" alt="模拟经营 4"> <img src="assets/cat-puzzle.svg" alt="解谜 4"> <img src="assets/cat-rhythm.svg" alt="节奏 2"> <img src="assets/cat-arcade.svg" alt="街机 5"> <img src="assets/cat-cozy.svg" alt="治愈 4"> <img src="assets/cat-lab.svg" alt="实验 2">
+<a href="https://xujiaderider.github.io/mini-games"><kbd> 　♪ 进入在线合集，开始游戏 　</kbd></a>
 
 </div>
 
-### 🌟 精选推荐
+### ♪ 精选推荐
 
 <table>
 <tr>
@@ -62,19 +62,19 @@
 <a href="https://xujiaderider.github.io/mini-games/INKFALL/"><img src="https://xujiaderider.github.io/mini-games/INKFALL/cover.jpg" width="250" alt="INKFALL 封面"></a><br>
 <b><a href="https://xujiaderider.github.io/mini-games/INKFALL/">INKFALL</a></b><br>
 <sub>墨落 · 最后的铅印 · A brutal comic in five issues</sub><br>
-<a href="https://xujiaderider.github.io/mini-games/INKFALL/"><kbd>▶ 试玩</kbd></a> <a href="https://github.com/xujiaderider/mini-games/tree/main/INKFALL"><kbd>📄 简介</kbd></a>
+<a href="https://xujiaderider.github.io/mini-games/INKFALL/"><kbd>▶ 试玩</kbd></a> <a href="https://github.com/xujiaderider/mini-games/tree/main/INKFALL"><kbd>简介</kbd></a>
 </td>
 <td width="33%" valign="top" align="center">
 <a href="https://xujiaderider.github.io/mini-games/PAPER-MOON/"><img src="https://xujiaderider.github.io/mini-games/PAPER-MOON/cover.jpg" width="250" alt="PAPER MOON 封面"></a><br>
 <b><a href="https://xujiaderider.github.io/mini-games/PAPER-MOON/">PAPER MOON</a></b><br>
 <sub>纸月 · a hand-drawn bullet hell</sub><br>
-<a href="https://xujiaderider.github.io/mini-games/PAPER-MOON/"><kbd>▶ 试玩</kbd></a> <a href="https://github.com/xujiaderider/mini-games/tree/main/PAPER-MOON"><kbd>📄 简介</kbd></a>
+<a href="https://xujiaderider.github.io/mini-games/PAPER-MOON/"><kbd>▶ 试玩</kbd></a> <a href="https://github.com/xujiaderider/mini-games/tree/main/PAPER-MOON"><kbd>简介</kbd></a>
 </td>
 <td width="33%" valign="top" align="center">
 <a href="https://xujiaderider.github.io/mini-games/LOTFALL/"><img src="https://xujiaderider.github.io/mini-games/LOTFALL/cover.jpg" width="250" alt="LOTFALL 封面"></a><br>
 <b><a href="https://xujiaderider.github.io/mini-games/LOTFALL/">LOTFALL</a></b><br>
 <sub>落槌 · An Auction House in Ten Days</sub><br>
-<a href="https://xujiaderider.github.io/mini-games/LOTFALL/"><kbd>▶ 试玩</kbd></a> <a href="https://github.com/xujiaderider/mini-games/tree/main/LOTFALL"><kbd>📄 简介</kbd></a>
+<a href="https://xujiaderider.github.io/mini-games/LOTFALL/"><kbd>▶ 试玩</kbd></a> <a href="https://github.com/xujiaderider/mini-games/tree/main/LOTFALL"><kbd>简介</kbd></a>
 </td>
 </tr>
 </table>
@@ -84,29 +84,29 @@
 <a href="https://xujiaderider.github.io/mini-games/EMBERFALL/"><img src="https://xujiaderider.github.io/mini-games/EMBERFALL/cover.jpg" width="250" alt="EMBERFALL 封面"></a><br>
 <b><a href="https://xujiaderider.github.io/mini-games/EMBERFALL/">EMBERFALL</a></b><br>
 <sub>余烬村 · 屠龙记 · Vanquish the Evil Dragon — Luminati 2.5D Engine</sub><br>
-<a href="https://xujiaderider.github.io/mini-games/EMBERFALL/"><kbd>▶ 试玩</kbd></a> <a href="https://github.com/xujiaderider/mini-games/tree/main/EMBERFALL"><kbd>📄 简介</kbd></a>
+<a href="https://xujiaderider.github.io/mini-games/EMBERFALL/"><kbd>▶ 试玩</kbd></a> <a href="https://github.com/xujiaderider/mini-games/tree/main/EMBERFALL"><kbd>简介</kbd></a>
 </td>
 <td width="33%" valign="top" align="center">
 <a href="https://xujiaderider.github.io/mini-games/OPUS/"><img src="https://xujiaderider.github.io/mini-games/OPUS/cover.jpg" width="250" alt="OPUS 封面"></a><br>
 <b><a href="https://xujiaderider.github.io/mini-games/OPUS/">OPUS</a></b><br>
 <sub>炼金术士之桌 · The Alchemist&#x27;s Table</sub><br>
-<a href="https://xujiaderider.github.io/mini-games/OPUS/"><kbd>▶ 试玩</kbd></a> <a href="https://github.com/xujiaderider/mini-games/tree/main/OPUS"><kbd>📄 简介</kbd></a>
+<a href="https://xujiaderider.github.io/mini-games/OPUS/"><kbd>▶ 试玩</kbd></a> <a href="https://github.com/xujiaderider/mini-games/tree/main/OPUS"><kbd>简介</kbd></a>
 </td>
 <td width="33%" valign="top" align="center">
 <a href="https://xujiaderider.github.io/mini-games/MOSS-AND-RUINS/"><img src="https://xujiaderider.github.io/mini-games/MOSS-AND-RUINS/cover.jpg" width="250" alt="MOSS &amp; RUINS 封面"></a><br>
 <b><a href="https://xujiaderider.github.io/mini-games/MOSS-AND-RUINS/">MOSS &amp; RUINS</a></b><br>
 <sub>苔与遗迹 · A Quiet Restoration</sub><br>
-<a href="https://xujiaderider.github.io/mini-games/MOSS-AND-RUINS/"><kbd>▶ 试玩</kbd></a> <a href="https://github.com/xujiaderider/mini-games/tree/main/MOSS-AND-RUINS"><kbd>📄 简介</kbd></a>
+<a href="https://xujiaderider.github.io/mini-games/MOSS-AND-RUINS/"><kbd>▶ 试玩</kbd></a> <a href="https://github.com/xujiaderider/mini-games/tree/main/MOSS-AND-RUINS"><kbd>简介</kbd></a>
 </td>
 </tr>
 </table>
 
-### 🎮 游戏图鉴
+### ♪ 全部曲目
 
 每个游戏一个文件夹，文件夹名就是游戏名；点封面直接玩，点「简介」看玩法说明与源码。
 
 <details open>
-<summary><b>🎬 动作 · ACTION</b>（7 款）</summary>
+<summary><b>▶ 动作 · ACTION</b>（7 款）</summary>
 
 <table>
 <tr>
@@ -168,7 +168,7 @@
 </details>
 
 <details open>
-<summary><b>🎯 射击 · SHOOTER</b>（3 款）</summary>
+<summary><b>✦ 射击 · SHOOTER</b>（3 款）</summary>
 
 <table>
 <tr>
@@ -196,7 +196,7 @@
 </details>
 
 <details open>
-<summary><b>♟️ 策略 · STRATEGY</b>（3 款）</summary>
+<summary><b>◆ 策略 · STRATEGY</b>（3 款）</summary>
 
 <table>
 <tr>
@@ -224,7 +224,7 @@
 </details>
 
 <details open>
-<summary><b>🏡 模拟经营 · SIMULATION</b>（4 款）</summary>
+<summary><b>♥ 模拟经营 · SIMULATION</b>（4 款）</summary>
 
 <table>
 <tr>
@@ -264,7 +264,7 @@
 </details>
 
 <details open>
-<summary><b>🧩 解谜 · PUZZLE</b>（4 款）</summary>
+<summary><b>◈ 解谜 · PUZZLE</b>（4 款）</summary>
 
 <table>
 <tr>
@@ -304,7 +304,7 @@
 </details>
 
 <details open>
-<summary><b>🎵 节奏 · RHYTHM</b>（2 款）</summary>
+<summary><b>♪ 节奏 · RHYTHM</b>（2 款）</summary>
 
 <table>
 <tr>
@@ -327,7 +327,7 @@
 </details>
 
 <details open>
-<summary><b>🕹️ 街机 · ARCADE</b>（5 款）</summary>
+<summary><b>★ 街机 · ARCADE</b>（5 款）</summary>
 
 <table>
 <tr>
@@ -372,7 +372,7 @@
 </details>
 
 <details open>
-<summary><b>🌿 治愈 · COZY</b>（4 款）</summary>
+<summary><b>❀ 治愈 · COZY</b>（4 款）</summary>
 
 <table>
 <tr>
@@ -412,7 +412,7 @@
 </details>
 
 <details open>
-<summary><b>🔬 实验 · LAB</b>（2 款）</summary>
+<summary><b>✧ 实验 · LAB</b>（2 款）</summary>
 
 <table>
 <tr>
@@ -434,28 +434,29 @@
 
 </details>
 
-### 🛠 收藏馆的打开方式
+### ♪ 使用说明
 
 | 方式 | 怎么做 |
 | --- | --- |
-| 🖱️ **在线即点即玩** | 打开 [在线合集](https://xujiaderider.github.io/mini-games)，按分类筛选或搜索，点卡片直接开玩 |
-| 📥 **下载离线玩** | 进入 [mini-games 仓库](https://github.com/xujiaderider/mini-games) 的游戏文件夹，下载 `index.html`，双击用浏览器打开 |
-| ⭐ **收藏 / 二创** | 欢迎 Star、Fork 与提 Issue；每个游戏都是独立文件夹，拿走其中一个不影响其他游戏 |
+| 在线试玩 | 打开 [在线合集](https://xujiaderider.github.io/mini-games)，按分类筛选或搜索，点卡片直接开玩 |
+| 离线游玩 | 进入 [mini-games 仓库](https://github.com/xujiaderider/mini-games) 的游戏文件夹，下载 `index.html`，双击用浏览器打开 |
+| 收藏 / 二创 | 欢迎 Star、Fork 与提 Issue；每个游戏都是独立文件夹，拿走其中一个不影响其他游戏 |
 
-### 📊 收藏馆小档案
+### ♪ 关于这个匣子
 
-| 项目 | 数据 |
+| | |
 | --- | --- |
-| 🎮 游戏总数 | **34** 款（动作 7 · 射击 3 · 策略 3 · 模拟经营 4 · 解谜 4 · 节奏 2 · 街机 5 · 治愈 4 · 实验 2） |
-| 📦 文件形态 | 每款游戏 **一个 HTML 文件**，双击即玩 |
-| 🌙 离线可玩 | **100%**（无需联网、无需安装、无广告） |
-| 🧱 外部依赖 | **0**（美术 / 字体 / 音乐 / 音效内嵌或运行时程序化生成） |
-| 🗂 仓库结构 | 一个游戏一个文件夹，文件夹名 = 游戏名，附 `README.md` 简介与 `cover.jpg` 封面 |
+| 游戏总数 | **34 款**（动作 7 · 射击 3 · 策略 3 · 模拟经营 4 · 解谜 4 · 节奏 2 · 街机 5 · 治愈 4 · 实验 2） |
+| 文件形态 | 每款游戏**一个 HTML 文件**，双击即玩 |
+| 离线可玩 | **100%** —— 无需联网、无需安装、无广告 |
+| 外部依赖 | **0** —— 美术、字体、音乐、音效内嵌或在运行时程序化生成 |
+| 仓库结构 | 一个游戏一个文件夹，文件夹名 = 游戏名，附 `README.md` 简介与 `cover.jpg` 封面 |
+| 视觉主题 | 洛天依应援色 **66CCFF** 同人应援风格（与官方无关） |
 
 ---
 
 <div align="center">
 
-<sub>✦ 用 ♥ 与代码做的小游戏 · 欢迎来玩 ✦</sub>
+<sub>♪ <b>天依的游戏匣</b> · 66CCFF · © xujiaderider</sub>
 
 </div>
