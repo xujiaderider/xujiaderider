@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="113" height="34" viewBox="0 0 113 34" role="img" aria-label="9 大分类">
+  <defs>
+    <linearGradient id="g4153" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c6cff"/><stop offset="1" stop-color="#4dc9ff"/>
+    </linearGradient>
+    <filter id="sg4153" x="-10%" y="-30%" width="120%" height="180%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="111" height="32" rx="16" fill="url(#g4153)" stroke="rgba(255,255,255,0.55)" stroke-width="1.2" filter="url(#sg4153)"/>
+  <text x="56.5" y="22.4" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="700" font-size="15" fill="#ffffff" letter-spacing="0.6">◆ 9 大分类</text>
+</svg>
