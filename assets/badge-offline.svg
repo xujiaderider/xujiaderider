@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="226" height="34" viewBox="0 0 226 34" role="img" aria-label="✦ 单文件 HTML · 离线可玩">
   <defs>
-    <linearGradient id="g89632" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="g26855" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#ff9a3c"/><stop offset="1" stop-color="#ff4d8d"/>
     </linearGradient>
-    <filter id="sg89632" x="-10%" y="-30%" width="120%" height="180%">
+    <filter id="sg26855" x="-10%" y="-30%" width="120%" height="180%">
       <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.35"/>
     </filter>
   </defs>
-  <rect x="1" y="1" width="224" height="32" rx="16" fill="url(#g89632)" stroke="rgba(255,255,255,0.55)" stroke-width="1.2" filter="url(#sg89632)"/>
+  <rect x="1" y="1" width="224" height="32" rx="16" fill="url(#g26855)" stroke="rgba(255,255,255,0.55)" stroke-width="1.2" filter="url(#sg26855)"/>
   <text x="113.0" y="22.4" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="700" font-size="15" fill="#ffffff" letter-spacing="0.6">✦ 单文件 HTML · 离线可玩</text>
 </svg>

@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="176" height="34" viewBox="0 0 176 34" role="img" aria-label="治愈 · 解压 · 二创">
   <defs>
-    <linearGradient id="g48108" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="g36841" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#35d0a5"/><stop offset="1" stop-color="#5fe7ff"/>
     </linearGradient>
-    <filter id="sg48108" x="-10%" y="-30%" width="120%" height="180%">
+    <filter id="sg36841" x="-10%" y="-30%" width="120%" height="180%">
       <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.35"/>
     </filter>
   </defs>
-  <rect x="1" y="1" width="174" height="32" rx="16" fill="url(#g48108)" stroke="rgba(255,255,255,0.55)" stroke-width="1.2" filter="url(#sg48108)"/>
+  <rect x="1" y="1" width="174" height="32" rx="16" fill="url(#g36841)" stroke="rgba(255,255,255,0.55)" stroke-width="1.2" filter="url(#sg36841)"/>
   <text x="88.0" y="22.4" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="700" font-size="15" fill="#ffffff" letter-spacing="0.6">治愈 · 解压 · 二创</text>
 </svg>

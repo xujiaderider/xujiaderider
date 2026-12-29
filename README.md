@@ -48,11 +48,9 @@
 
 <a href="https://xujiaderider.github.io/mini-games"><kbd> 　▶ 进入在线合集 · 马上开玩 　</kbd></a>
 
-<br><br>
+<br>
 
-| 🎬 动作 | 🎯 射击 | ♟️ 策略 | 🏡 模拟经营 | 🧩 解谜 | 🎵 节奏 | 🕹️ 街机 | 🌿 治愈 | 🔬 实验 |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 7 | 3 | 3 | 4 | 4 | 2 | 5 | 4 | 2 |
+<img src="assets/cat-act.svg" alt="动作 7"> <img src="assets/cat-shooter.svg" alt="射击 3"> <img src="assets/cat-strategy.svg" alt="策略 3"> <img src="assets/cat-sim.svg" alt="模拟经营 4"> <img src="assets/cat-puzzle.svg" alt="解谜 4"> <img src="assets/cat-rhythm.svg" alt="节奏 2"> <img src="assets/cat-arcade.svg" alt="街机 5"> <img src="assets/cat-cozy.svg" alt="治愈 4"> <img src="assets/cat-lab.svg" alt="实验 2">
 
 </div>
 

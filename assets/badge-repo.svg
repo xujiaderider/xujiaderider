@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="172" height="34" viewBox="0 0 172 34" role="img" aria-label="★ GitHub 源码仓库">
   <defs>
-    <linearGradient id="g93265" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="g64898" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#35c8ff"/>
     </linearGradient>
-    <filter id="sg93265" x="-10%" y="-30%" width="120%" height="180%">
+    <filter id="sg64898" x="-10%" y="-30%" width="120%" height="180%">
       <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.35"/>
     </filter>
   </defs>
-  <rect x="1" y="1" width="170" height="32" rx="16" fill="url(#g93265)" stroke="rgba(255,255,255,0.55)" stroke-width="1.2" filter="url(#sg93265)"/>
+  <rect x="1" y="1" width="170" height="32" rx="16" fill="url(#g64898)" stroke="rgba(255,255,255,0.55)" stroke-width="1.2" filter="url(#sg64898)"/>
   <text x="86.0" y="22.4" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="700" font-size="15" fill="#ffffff" letter-spacing="0.6">★ GitHub 源码仓库</text>
 </svg>
